@@ -1,0 +1,71 @@
+﻿{
+    "name":  "Lab 06 - University Gmail Assistant",
+    "nodes":  [
+                  {
+                      "parameters":  {
+
+                                     },
+                      "type":  "n8n-nodes-base.manualTrigger",
+                      "typeVersion":  1,
+                      "position":  [
+                                       0,
+                                       0
+                                   ],
+                      "id":  "3b948bba-6218-4886-96f3-ff46dfbbfb70",
+                      "name":  "When clicking â€˜Execute workflowâ€™"
+                  },
+                  {
+                      "parameters":  {
+                                         "resource":  "draft",
+                                         "subject":  "Lab 06 - University Assistant Gmail Test",
+                                         "emailType":  "html",
+                                         "message":  " \u003cdiv style=\"font-family:Arial,sans-serif; font-size:14px; line-height:1.7; color:#222;\"\u003e   \u003cp\u003eHello,\u003c/p\u003e    \u003cp\u003e     This is a test email draft created by the     \u003cstrong\u003eLab 06 University AI Assistant\u003c/strong\u003e     using n8n and the Gmail API.   \u003c/p\u003e    \u003cp\u003e     This workflow demonstrates Gmail integration     with our University Assistant project.   \u003c/p\u003e    \u003cp\u003e     \u003cstrong\u003eNote:\u003c/strong\u003e This email is saved as a draft     and will not be sent automatically.   \u003c/p\u003e    \u003cp\u003e     Regards,\u003cbr\u003e     \u003cstrong\u003eUniversity AI Assistant\u003c/strong\u003e   \u003c/p\u003e \u003c/div\u003e",
+                                         "options":  {
+
+                                                     }
+                                     },
+                      "type":  "n8n-nodes-base.gmail",
+                      "typeVersion":  2.2,
+                      "position":  [
+                                       224,
+                                       0
+                                   ],
+                      "id":  "77d9fc55-a24e-4f8b-8008-3c10c112aafd",
+                      "name":  "Create a draft",
+                      "webhookId":  "5e80eaac-6fdd-4201-9775-be1372140c57"
+                  }
+              ],
+    "pinData":  {
+
+                },
+    "connections":  {
+                        "When clicking â€˜Execute workflowâ€™":  {
+                                                                     "main":  [
+                                                                                  [
+                                                                                      {
+                                                                                          "node":  "Create a draft",
+                                                                                          "type":  "main",
+                                                                                          "index":  0
+                                                                                      }
+                                                                                  ]
+                                                                              ]
+                                                                 }
+                    },
+    "active":  false,
+    "settings":  {
+                     "executionOrder":  "v1",
+                     "binaryMode":  "separate"
+                 },
+    "versionId":  "5762dd5b-ec7e-47c3-b7cb-1db154e630b8",
+    "meta":  {
+                 "templateCredsSetupCompleted":  true,
+                 "instanceId":  "ec37351a1c4b7cf268e442e4bb2d1f0686cc39fb6b2b8eba9da9ddaad940ac12"
+             },
+    "nodeGroups":  [
+
+                   ],
+    "id":  "NraJZ1qrIbvOOcZN",
+    "tags":  [
+
+             ]
+}

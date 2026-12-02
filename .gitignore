@@ -1,0 +1,35 @@
+﻿# Virtual environments and caches
+**/rag_env/
+**/agent_env/
+**/venv/
+**/.venv/
+**/__pycache__/
+**/.ipynb_checkpoints/
+
+# Databases and local model data
+**/chroma_db/
+**/workflows_backup/
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+**/credentials.json
+**/token.json
+**/token_*.json
+**/client_secret*.json
+**/service_account*.json
+*.pem
+*.key
+
+# Original lab handouts
+**/Lab sheet *.pdf
+
+# Lab 05 source PDFs - exclude until redistribution permission is confirmed
+Lab-05-RAG-Pipeline/data/*.pdf
+
+# Lab 01 downloaded dataset archive
+Lab-01-Machine-Learning/notebook/sentiment_labelled_sentences.zip

@@ -1,0 +1,90 @@
+# Virtual environments
+rag_env/
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local vector database (rebuilt from data/*.pdf via ingest.py)
+chroma_db/
+
+# Temporary backup directories under results/ (preserve evaluation CSVs)
+results/backup_*/
+
+# Logs
+*.log
+
+# OS temporary & metadata files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*~
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+rag_env/
+agent_env/
+
+# Local model and vector databases
+chroma_db/
+vector_db/
+vector_store/
+*.faiss
+
+# Secrets and authentication
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+token_*.json
+client_secret*.json
+service_account*.json
+*.pem
+*.key
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files and logs
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Original university lab handouts
+Lab sheet *.pdf
+

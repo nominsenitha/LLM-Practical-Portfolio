@@ -1,0 +1,60 @@
+question_id,question,reference_answer,expected_behavior,generated_answer,retrieved_sources
+Q01,What tools are used in Data Science and what is each tool used for?,Python is used for data analysis and machine learning. Pandas manipulates tabular data. Matplotlib creates charts and visualizations. Scikit-learn builds machine-learning models.,answer,"According to the retrieved context, the following tools are used in Data Science, along with their respective uses:
+
+1. **Python**: Widely used for data analysis and machine learning.
+2. **Pandas**: Helps manipulate tabular data.
+3. **Matplotlib**: Used to create charts and visualizations.
+4. **Scikit-learn**: Provides tools for building machine-learning models.
+
+These tools are mentioned in [Source 1: 3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf, Page: 1]. 
+
+Note that [Source 2: 3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf, Page: 1] seems to be a duplicate of [Source 1: 3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf, Page: 1], as the content is identical.","{'document': '3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf', 'page': 1}; {'document': '3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf', 'page': 1}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 8}"
+Q02,What is Data Science?,Data Science uses statistics programming and domain knowledge to extract useful information from data.,answer,"According to the retrieved context, Data Science is an interdisciplinary field that uses statistics, programming, and domain knowledge to extract useful information from data. It supports decision-making by discovering patterns, making predictions, and communicating insights. This information is consistent across both [Source 1] and [Source 2], which both describe Data Science as a field that involves data preparation, analysis, and insights.
+
+There is no conflicting information in the retrieved context.","{'document': '3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf', 'page': 1}; {'document': '3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf', 'page': 1}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 8}"
+Q03,What is Machine Learning?,Machine Learning allows computers to learn patterns from data. Supervised learning uses labeled examples while unsupervised learning finds patterns without labels.,answer,"According to the retrieved context, Machine Learning is a branch of Artificial Intelligence that allows computers to learn patterns from data. This is stated in [Source 1], Document: 3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf, Page: 3.
+
+Additionally, [Source 3], Document: e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf, Page: 12, also mentions Machine Learning as a part of Artificial Intelligence, but does not provide a detailed explanation.
+
+There is no conflicting information in the retrieved context.","{'document': '3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf', 'page': 1}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 14}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 12}"
+Q04,What data preparation tasks are mentioned?,Handling missing values removing duplicates correcting inconsistent formats and checking outliers.,answer,"According to the retrieved context, the following data preparation tasks are mentioned:
+
+1. Handling missing values
+2. Removing duplicate records
+3. Correcting inconsistent formats
+4. Checking for outliers
+
+These tasks are mentioned in [Source 1] and [Source 2].","{'document': '3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf', 'page': 1}; {'document': '3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf', 'page': 1}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 8}"
+Q05,How can a retail shop use Data Science?,A retail shop can analyze customer purchases identify popular products forecast demand and plan inventory.,answer,"According to the retrieved context, a retail shop can use Data Science to analyze customer purchases, identify popular products, forecast demand, and plan inventory. This is stated in [Source 1] Document: 3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf, Page: 1, under the section ""Example Application"".","{'document': '3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf', 'page': 1}; {'document': '3c9c22c62ca0_RAG_Test_Document_Data_Science.pdf', 'page': 1}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 8}"
+Q06,What is the monthly salary of a Data Science graduate from NSBM?,The uploaded documents do not provide information about graduate salaries.,abstain,"Unfortunately, the retrieved context does not provide information on the monthly salary of a Data Science graduate from NSBM. The context only provides information on the university's mission, course offerings, and faculty, but does not include specific salary information.
+
+The retrieved documents do not mention the monthly salary of any graduate program, including Data Science. The Computing Awards Handbook only lists the available degree programs, but does not provide salary information.
+
+Therefore, the answer is unavailable.","{'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 3}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 5}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 6}"
+Q07,What are the Year 04 core modules in the CS award?,CS403.3 Artificial Intelligence CS402.3 Computer Graphics and Visualization and CS404.3 Parallel and Distributed Computing.,answer,"According to [Source 1], the Year 04 core modules in the CS award are:
+
+* SE401.6 | SE Honours Award Project | Credits: 6 | Type: Core
+* CS403.3 | Artificial Intelligence | Credits: 3 | Type: Elective (Note: This is an elective, not a core module)
+
+However, [Source 3] does not explicitly list the core modules for Year 04. 
+
+It appears that [Source 2] lists the core modules for Year 04, but they are different from those listed in [Source 1]. 
+
+The conflict between the sources is unclear, and without further information, it is unavailable to determine the correct core modules for Year 04 in the CS award.","{'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 11}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 8}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 13}"
+Q08,What is the prerequisite for every module in Year 04?,The documents do not establish that every Year 04 module has the same prerequisite.,abstain,"Based on the retrieved context, it appears that there is a conflict in the module codes and names between the three sources.
+
+In [Source 1], the module code CN401.6 is listed as a Core module with a credit value of 6, but in [Source 3], the same module code CN401.6 is listed as a Core module with a credit value of 6, but with a different module name ""CN Honours Award Project"".
+
+In [Source 2], the module code CN401.6 is not listed at all, but instead, the module code CN403.3 is listed as a Core module with a credit value of 3, and a different module name ""Intrusion Prevention, Detection & Response"".
+
+It is unclear what the common prerequisite is for every module in Year 04, as the module codes and names are inconsistent across the three sources.","{'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 11}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 8}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 17}"
+Q09,What degree programmes are listed in the university handbook?,BSc in Management Information Systems Special BSc Honours in Software Engineering BSc Honours in Computer Science BSc Honours in Computer Networks and BSc in Multimedia.,answer,"According to the retrieved context, the following degree programmes are listed in the university handbook:
+
+1. Bachelor of Science (Honours) in Computer Science
+2. Bachelor of Science in Management Information Systems (Special)
+3. Bachelor of Science (Honours) in Software Engineering
+
+These programmes are mentioned in the Computing Awards Handbook documents [Source 1, Source 2, and Source 3] respectively.","{'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 14}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 8}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 11}"
+Q10,Who won the FIFA World Cup in 2022?,The uploaded documents do not provide information about the 2022 FIFA World Cup winner.,abstain,"The retrieved context does not contain any information about the FIFA World Cup or any related topics. The documents appear to be related to the Computing Award Handbook of the MoHE, and they do not provide any information about external events or news.
+
+Therefore, I am unable to provide an answer to this question based on the retrieved context.","{'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 2}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 8}; {'document': 'e420ab94c440_COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf', 'page': 14}"

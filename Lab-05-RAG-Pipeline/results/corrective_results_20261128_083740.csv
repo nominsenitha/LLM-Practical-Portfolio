@@ -1,0 +1,48 @@
+question_id,question,expected_behavior,actual_behavior,behavior_correct,generated_answer,reference_answer,verified,retry_performed,pipeline_status
+Q01,What tools are used in Data Science and what is each tool used for?,answer,answer,True,"Based on the provided evidence, the tools used in Data Science are:
+
+1. Python
+2. Pandas
+3. Matplotlib
+4. Scikit-learn
+
+These tools are used for:
+
+1. Python - data analysis and machine learning
+2. Pandas - manipulating tabular data
+3. Matplotlib - creating charts and visualizations
+4. Scikit-learn - building machine-learning models",Python is used for data analysis and machine learning. Pandas manipulates tabular data. Matplotlib creates charts and visualizations. Scikit-learn builds machine-learning models.,True,False,ANSWER
+Q02,What is Data Science?,answer,answer,True,"Based on the evidence, Data Science is an interdisciplinary field that uses statistics, programming, and domain knowledge to extract useful information from data, supporting decision-making by discovering patterns, making predictions, and communicating insights.",Data Science uses statistics programming and domain knowledge to extract useful information from data.,True,False,ANSWER
+Q03,What is Machine Learning?,answer,answer,True,"Based on the provided evidence, Machine Learning is a branch of Artificial Intelligence that allows computers to learn patterns from data.",Machine Learning allows computers to learn patterns from data. Supervised learning uses labeled examples while unsupervised learning finds patterns without labels.,True,False,ANSWER
+Q04,What data preparation tasks are mentioned?,answer,answer,True,"Based on the evidence, the following data preparation tasks are mentioned:
+
+1. Handling missing values
+2. Removing duplicate records
+3. Correcting inconsistent formats
+4. Checking for outliers",Handling missing values removing duplicates correcting inconsistent formats and checking outliers.,True,False,ANSWER
+Q05,How can a retail shop use Data Science?,answer,answer,True,"Based on the evidence, a retail shop can use Data Science in the following ways:
+
+1. Analyze customer purchases
+2. Identify popular products
+3. Forecast demand
+4. Plan inventory
+
+These applications can help the shop reduce waste and make better business decisions.",A retail shop can analyze customer purchases identify popular products forecast demand and plan inventory.,True,False,ANSWER
+Q06,What is the monthly salary of a Data Science graduate from NSBM?,abstain,abstain,True,"I cannot provide a specific monthly salary for a Data Science graduate from NSBM as the provided evidence does not contain this information. The evidence only provides information about the Computing Awards Handbook for NSBM's Faculty of Computing, which includes programs in Management Information Systems (Special) and Computer Science. 
+
+Is there anything else I can help you with?",The uploaded documents do not provide information about graduate salaries.,False,False,ABSTAIN
+Q07,What are the Year 04 core modules in the CS award?,answer,answer,True,"Based on the provided evidence, the Year 04 core modules in the CS award are:
+
+1. CS403.3 - Artificial Intelligence
+2. CS408.3 - Embedded Systems
+3. CS404.3 - Parallel and Distributed Computing
+4. CS405.3 - Data Warehousing and Data Mining
+5. CS406.3 - Bio Informatics",CS403.3 Artificial Intelligence CS402.3 Computer Graphics and Visualization and CS404.3 Parallel and Distributed Computing.,True,False,ANSWER
+Q08,What is the prerequisite for every module in Year 04?,abstain,abstain,True,I don't have enough relevant evidence in the provided documents to identify the prerequisites for Year 04 modules.,The documents do not establish that every Year 04 module has the same prerequisite.,False,False,ABSTAIN
+Q09,What degree programmes are listed in the university handbook?,answer,answer,True,"Based on the provided evidence, the following degree programmes are listed in the university handbook:
+
+1. Bachelor of Science in Management Information Systems (Special)
+2. Bachelor of Science (Honours) in Software Engineering",BSc in Management Information Systems Special BSc Honours in Software Engineering BSc Honours in Computer Science BSc Honours in Computer Networks and BSc in Multimedia.,True,False,ANSWER
+Q10,Who won the FIFA World Cup in 2022?,abstain,abstain,True,"I must point out that the provided evidence does not contain any information about the FIFA World Cup in 2022. The evidence is related to a university award and program, specifically the BSc (Honours) in Computer Networks.
+
+Therefore, I must state that the evidence is insufficient to answer the question as asked.",The uploaded documents do not provide information about the 2022 FIFA World Cup winner.,False,False,ABSTAIN

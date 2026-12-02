@@ -1,0 +1,11 @@
+question_id,question,reference_answer,expected_behavior,supporting_document
+Q01,What tools are used in Data Science and what is each tool used for?,"Python is used for data analysis and machine learning. Pandas manipulates tabular data. Matplotlib creates charts and visualizations. Scikit-learn builds machine-learning models.",answer,RAG_Test_Document_Data_Science.pdf
+Q02,What is Data Science?,"Data Science uses statistics programming and domain knowledge to extract useful information from data.",answer,RAG_Test_Document_Data_Science.pdf
+Q03,What is Machine Learning?,"Machine Learning allows computers to learn patterns from data. Supervised learning uses labeled examples while unsupervised learning finds patterns without labels.",answer,RAG_Test_Document_Data_Science.pdf
+Q04,What data preparation tasks are mentioned?,"Handling missing values removing duplicates correcting inconsistent formats and checking outliers.",answer,RAG_Test_Document_Data_Science.pdf
+Q05,How can a retail shop use Data Science?,"A retail shop can analyze customer purchases identify popular products forecast demand and plan inventory.",answer,RAG_Test_Document_Data_Science.pdf
+Q06,What is the monthly salary of a Data Science graduate from NSBM?,"The uploaded documents do not provide information about graduate salaries.",abstain,Not available in documents
+Q07,What are the Year 04 core modules in the CS award?,"CS403.3 Artificial Intelligence, CS402.3 Computer Graphics and Visualization, CS404.3 Parallel and Distributed Computing, and CS401.6 CS Honours Award Project.",answer,COMPUTING AWARD HANDBOOK
+Q08,What is the prerequisite for every module in Year 04?,"The documents do not establish that every Year 04 module has the same prerequisite.",abstain,Not available in documents
+Q09,What degree programmes are listed in the university handbook?,"BSc in Management Information Systems Special BSc Honours in Software Engineering BSc Honours in Computer Science BSc Honours in Computer Networks and BSc in Multimedia.",answer,COMPUTING AWARD HANDBOOK
+Q10,Who won the FIFA World Cup in 2022?,"The uploaded documents do not provide information about the 2022 FIFA World Cup winner.",abstain,Not available in documents

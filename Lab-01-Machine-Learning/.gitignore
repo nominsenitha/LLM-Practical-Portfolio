@@ -1,0 +1,46 @@
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+rag_env/
+agent_env/
+
+# Local model and vector databases
+chroma_db/
+vector_db/
+vector_store/
+*.faiss
+
+# Secrets and authentication
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+token_*.json
+client_secret*.json
+service_account*.json
+*.pem
+*.key
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files and logs
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Original university lab handouts
+Lab sheet *.pdf
+

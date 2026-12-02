@@ -1,0 +1,199 @@
+
+# ============================================================
+# PUSL3205 - Lab 06: Building a Tool-Using AI Agent with Ollama
+# Python + Ollama + SQLite + RAG + Google APIs + n8n + Docker
+# ============================================================
+
+
+# ------------------------------------------------------------
+# 1. Python Virtual Environments
+# ------------------------------------------------------------
+agent_env/
+venv/
+.venv/
+env/
+ENV/
+
+
+# ------------------------------------------------------------
+# 2. Python Cache and Compiled Files
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+
+# ------------------------------------------------------------
+# 3. Environment Variables and Secrets
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+secrets/
+private/
+
+
+# ------------------------------------------------------------
+# 4. Google OAuth Credentials and Tokens
+# ------------------------------------------------------------
+credentials.json
+token.json
+client_secret*.json
+service_account*.json
+google_credentials*.json
+google_token*.json
+
+# OAuth credentials and tokens in any subfolder
+**/credentials.json
+**/token.json
+**/client_secret*.json
+**/service_account*.json
+
+# Additional Google OAuth tokens
+**/token_*.json
+**/*token_backup*.json
+
+# ------------------------------------------------------------
+# 5. SQLite Databases and Local Agent Memory
+# ------------------------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Keep database structure or example scripts in Git,
+# but do not upload actual conversation memory databases.
+
+
+# ------------------------------------------------------------
+# 6. RAG Vector Database / Embeddings Cache
+# ------------------------------------------------------------
+chroma_db/
+chroma/
+vector_db/
+vector_store/
+faiss_index/
+*.faiss
+*.index
+
+
+# ------------------------------------------------------------
+# 7. n8n Workflow Backups and Local Data
+# ------------------------------------------------------------
+Part_E/workflows_backup/
+
+.n8n/
+n8n_data/
+n8n_backup/
+n8n_backups/
+
+# IMPORTANT:
+# Part_E/workflows/ is NOT ignored.
+# Sanitized workflow JSON files can be uploaded to GitHub.
+
+
+# ------------------------------------------------------------
+# 8. Docker Local Data and Override Files
+# ------------------------------------------------------------
+docker-compose.override.yml
+compose.override.yml
+
+# Do NOT ignore Dockerfile or docker-compose.yml
+# because these may be needed for project setup.
+
+
+# ------------------------------------------------------------
+# 9. VS Code and Editor Files
+# ------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ------------------------------------------------------------
+# 10. Logs and Temporary Files
+# ------------------------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+
+# ------------------------------------------------------------
+# 11. Build and Package Files
+# ------------------------------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+
+# ------------------------------------------------------------
+# 12. Jupyter Notebook Checkpoints
+# ------------------------------------------------------------
+.ipynb_checkpoints/
+
+
+# ------------------------------------------------------------
+# 13. Local Downloads and Exports
+# ------------------------------------------------------------
+downloads/
+local_exports/
+
+
+# ------------------------------------------------------------
+# 14. Files We Want to KEEP in GitHub
+# ------------------------------------------------------------
+# These are documentation / evidence files.
+# Do not ignore them:
+#
+# README.md
+# requirements.txt
+# .gitignore
+# .env.example
+# Part_A/
+# Part_B/
+# Part_C/
+# Part_D/           (except OAuth credentials/tokens)
+# Part_E/           (except workflow backups and secrets)
+# screenshots/
+# Part_E/workflows/
+# Dockerfile
+# docker-compose.yml
+
+# Original lab handout
+Lab sheet 6 (1).pdf
+
+# Local files generated during agent testing
+created_files/
+
+# ============================================================
+# End of Lab 06 .gitignore
+# ============================================================

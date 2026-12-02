@@ -1,0 +1,98 @@
+﻿{
+    "name":  "Lab 06 - University Google Docs",
+    "nodes":  [
+                  {
+                      "parameters":  {
+
+                                     },
+                      "type":  "n8n-nodes-base.manualTrigger",
+                      "typeVersion":  1,
+                      "position":  [
+                                       0,
+                                       0
+                                   ],
+                      "id":  "494a29e0-440d-4564-8b86-ead7fab93687",
+                      "name":  "When clicking â€˜Execute workflowâ€™"
+                  },
+                  {
+                      "parameters":  {
+                                         "folderId":  "default",
+                                         "title":  "Lab 06 - University Assistant Test Document"
+                                     },
+                      "type":  "n8n-nodes-base.googleDocs",
+                      "typeVersion":  2,
+                      "position":  [
+                                       224,
+                                       0
+                                   ],
+                      "id":  "c32e6c3b-8a8a-4058-9398-d6f30dc6fbb9",
+                      "name":  "Create a document"
+                  },
+                  {
+                      "parameters":  {
+                                         "operation":  "update",
+                                         "documentURL":  "YOUR_GOOGLE_DOC_URL",
+                                         "actionsUi":  {
+                                                           "actionFields":  [
+                                                                                {
+                                                                                    "action":  "insert",
+                                                                                    "text":  "={{ [ \"UNIVERSITY ASSISTANT - SAMPLE REPORT\", \"\", \"Lab: PUSL3205 - Lab 06\", \"Topic: Large Language Models and Generative AI\", \"\", \"UNIVERSITY ASSISTANT FEATURES\", \"\", \"1. AI Chat using Ollama\", \"2. Conversation Memory\", \"3. RAG-based Question Answering\", \"4. Google Calendar Integration\", \"5. Google Sheets Student Record Management\", \"6. Google Docs Document Generation\", \"7. Human Approval Before Calendar Event Creation\", \"\", \"GOOGLE SHEETS TEST\", \"\", \"Student: S003 - John\", \"Course: Data Science\", \"Updated Status: Active\", \"\", \"CONCLUSION\", \"\", \"This is a demonstration document generated through the Lab 06 n8n Google Docs workflow.\" ].join(\"\\n\") }}"
+                                                                                }
+                                                                            ]
+                                                       }
+                                     },
+                      "type":  "n8n-nodes-base.googleDocs",
+                      "typeVersion":  2,
+                      "position":  [
+                                       448,
+                                       0
+                                   ],
+                      "id":  "ac7c6fc3-058a-454a-8336-afde8c33dcd2",
+                      "name":  "Update a document"
+                  }
+              ],
+    "pinData":  {
+
+                },
+    "connections":  {
+                        "When clicking â€˜Execute workflowâ€™":  {
+                                                                     "main":  [
+                                                                                  [
+                                                                                      {
+                                                                                          "node":  "Create a document",
+                                                                                          "type":  "main",
+                                                                                          "index":  0
+                                                                                      }
+                                                                                  ]
+                                                                              ]
+                                                                 },
+                        "Create a document":  {
+                                                  "main":  [
+                                                               [
+                                                                   {
+                                                                       "node":  "Update a document",
+                                                                       "type":  "main",
+                                                                       "index":  0
+                                                                   }
+                                                               ]
+                                                           ]
+                                              }
+                    },
+    "active":  false,
+    "settings":  {
+                     "executionOrder":  "v1",
+                     "binaryMode":  "separate"
+                 },
+    "versionId":  "e6898180-0080-4051-b61b-a6cbf1431148",
+    "meta":  {
+                 "templateCredsSetupCompleted":  true,
+                 "instanceId":  "ec37351a1c4b7cf268e442e4bb2d1f0686cc39fb6b2b8eba9da9ddaad940ac12"
+             },
+    "nodeGroups":  [
+
+                   ],
+    "id":  "tnUA3t09RgVSSKZO",
+    "tags":  [
+
+             ]
+}
